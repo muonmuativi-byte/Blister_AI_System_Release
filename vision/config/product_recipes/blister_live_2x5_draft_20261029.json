@@ -1,0 +1,439 @@
+{
+  "schema_version": "vision-quality-recipe/v1",
+  "recipe_id": "BLISTER-LIVE-2X5-DRAFT",
+  "revision": "draft-20261029-v1",
+  "approval_status": "PROPOSED",
+  "approval": {
+    "approved_by": null,
+    "approved_at_utc": null,
+    "approval_evidence": null
+  },
+  "product_identity": {
+    "product_code": null,
+    "display_name": "UNKNOWN_PRODUCT_VISUAL_2X5_DRAFT",
+    "status": "OPERATOR_APPROVAL_REQUIRED",
+    "visual_description": "Two measured rows with five detected pockets per row"
+  },
+  "model_profile": "V1_BLISTER_POCKET",
+  "model_identity": {
+    "profile": "V1_BLISTER_POCKET",
+    "sha256": "46449a5a6dc1e55a914da3a5faecef8a2013fddc03459856409d5377ea6da321",
+    "status": "MEASURED_FROM_SESSION"
+  },
+  "setup_identity": {
+    "setup_id": "P1-A-20261016-132546",
+    "calibration_id": "9b9d6c46-b2a3-426b-b618-c633b9e94244",
+    "calibration_status": "PROVISIONAL",
+    "detection_roi_revision": "proposal-20261021-01",
+    "status": "MEASURED_BUT_NOT_MACHINE_ACCEPTED"
+  },
+  "expected_pocket_count": 10,
+  "pocket_slots": [
+    {
+      "slot_id": "R1C1",
+      "center_normalized": [
+        0.17050587520967547,
+        0.2682168576129447
+      ],
+      "status": "PROPOSED_FROM_MEASURED_REAL_LIVE",
+      "measurement": {
+        "status": "MEASURED",
+        "samples": 305,
+        "center_mean": [
+          0.1704481964395094,
+          0.26823880690158713
+        ],
+        "center_median": [
+          0.17050587520967547,
+          0.2682168576129447
+        ],
+        "center_p05": [
+          0.16958115753049857,
+          0.26733844611646573
+        ],
+        "center_p95": [
+          0.17128236230507077,
+          0.26917089884709067
+        ],
+        "center_std": [
+          0.0006614415227321881,
+          0.0005423106365712758
+        ],
+        "max_radius": 0.007292192010648656
+      }
+    },
+    {
+      "slot_id": "R1C2",
+      "center_normalized": [
+        0.34139698589795475,
+        0.27331118433410756
+      ],
+      "status": "PROPOSED_FROM_MEASURED_REAL_LIVE",
+      "measurement": {
+        "status": "MEASURED",
+        "samples": 305,
+        "center_mean": [
+          0.3413743605781467,
+          0.27330518085975386
+        ],
+        "center_median": [
+          0.34139698589795475,
+          0.27331118433410756
+        ],
+        "center_p05": [
+          0.3405450076677881,
+          0.2726137889491673
+        ],
+        "center_p95": [
+          0.34219955558997583,
+          0.2740161507028592
+        ],
+        "center_std": [
+          0.0006630507067601888,
+          0.0004407657290391955
+        ],
+        "max_radius": 0.007267407057740086
+      }
+    },
+    {
+      "slot_id": "R1C3",
+      "center_normalized": [
+        0.5143636887578149,
+        0.27516619364505623
+      ],
+      "status": "PROPOSED_FROM_MEASURED_REAL_LIVE",
+      "measurement": {
+        "status": "MEASURED",
+        "samples": 305,
+        "center_mean": [
+          0.5143460728201356,
+          0.2751772655494766
+        ],
+        "center_median": [
+          0.5143636887578149,
+          0.27516619364505623
+        ],
+        "center_p05": [
+          0.513309325182189,
+          0.2744987951968372
+        ],
+        "center_p95": [
+          0.5153550176082202,
+          0.2759178269059825
+        ],
+        "center_std": [
+          0.0007207059845998145,
+          0.0004254709018306146
+        ],
+        "max_radius": 0.006280391648339116
+      }
+    },
+    {
+      "slot_id": "R1C4",
+      "center_normalized": [
+        0.6838802918100227,
+        0.27854202714813486
+      ],
+      "status": "PROPOSED_FROM_MEASURED_REAL_LIVE",
+      "measurement": {
+        "status": "MEASURED",
+        "samples": 305,
+        "center_mean": [
+          0.6838014847460109,
+          0.2785807227936373
+        ],
+        "center_median": [
+          0.6838802918100227,
+          0.27854202714813486
+        ],
+        "center_p05": [
+          0.6826322247988922,
+          0.2779338474667639
+        ],
+        "center_p95": [
+          0.6849575343920501,
+          0.2793135664406838
+        ],
+        "center_std": [
+          0.0007963481456383959,
+          0.0004232854437515212
+        ],
+        "max_radius": 0.00567892540800774
+      }
+    },
+    {
+      "slot_id": "R1C5",
+      "center_normalized": [
+        0.851736161736109,
+        0.27201340579170324
+      ],
+      "status": "PROPOSED_FROM_MEASURED_REAL_LIVE",
+      "measurement": {
+        "status": "MEASURED",
+        "samples": 305,
+        "center_mean": [
+          0.8517090546127895,
+          0.272039614581424
+        ],
+        "center_median": [
+          0.851736161736109,
+          0.27201340579170324
+        ],
+        "center_p05": [
+          0.8503229120999837,
+          0.27137465731515936
+        ],
+        "center_p95": [
+          0.8529912134514979,
+          0.2727532537940876
+        ],
+        "center_std": [
+          0.0008793061161936616,
+          0.0004221374702661684
+        ],
+        "max_radius": 0.006161328359965392
+      }
+    },
+    {
+      "slot_id": "R2C1",
+      "center_normalized": [
+        0.17363049217608054,
+        0.7286782809555166
+      ],
+      "status": "PROPOSED_FROM_MEASURED_REAL_LIVE",
+      "measurement": {
+        "status": "MEASURED",
+        "samples": 305,
+        "center_mean": [
+          0.17362978710634275,
+          0.7287306219907059
+        ],
+        "center_median": [
+          0.17363049217608054,
+          0.7286782809555166
+        ],
+        "center_p05": [
+          0.1727508445356368,
+          0.7278703508648852
+        ],
+        "center_p95": [
+          0.17452543148615424,
+          0.7295358550196185
+        ],
+        "center_std": [
+          0.0006619894340572126,
+          0.0005098311687892963
+        ],
+        "max_radius": 0.006972613970626143
+      }
+    },
+    {
+      "slot_id": "R2C2",
+      "center_normalized": [
+        0.34272467509123256,
+        0.7314655913877255
+      ],
+      "status": "PROPOSED_FROM_MEASURED_REAL_LIVE",
+      "measurement": {
+        "status": "MEASURED",
+        "samples": 305,
+        "center_mean": [
+          0.3427204978220476,
+          0.7314685352546941
+        ],
+        "center_median": [
+          0.34272467509123256,
+          0.7314655913877255
+        ],
+        "center_p05": [
+          0.34176857083458934,
+          0.7307782449806873
+        ],
+        "center_p95": [
+          0.3436875578366635,
+          0.7320729746225283
+        ],
+        "center_std": [
+          0.0006995293395391013,
+          0.0003812768597807136
+        ],
+        "max_radius": 0.006581791883424228
+      }
+    },
+    {
+      "slot_id": "R2C3",
+      "center_normalized": [
+        0.5144707150970312,
+        0.7330421831044599
+      ],
+      "status": "PROPOSED_FROM_MEASURED_REAL_LIVE",
+      "measurement": {
+        "status": "MEASURED",
+        "samples": 305,
+        "center_mean": [
+          0.5144446651080609,
+          0.7330061527087168
+        ],
+        "center_median": [
+          0.5144707150970312,
+          0.7330421831044599
+        ],
+        "center_p05": [
+          0.5134524735000106,
+          0.7323223279915068
+        ],
+        "center_p95": [
+          0.5154474251624958,
+          0.7337519923121633
+        ],
+        "center_std": [
+          0.0007315213990208652,
+          0.00044474275397554723
+        ],
+        "max_radius": 0.006550523288228212
+      }
+    },
+    {
+      "slot_id": "R2C4",
+      "center_normalized": [
+        0.683969231364699,
+        0.7291391411662774
+      ],
+      "status": "PROPOSED_FROM_MEASURED_REAL_LIVE",
+      "measurement": {
+        "status": "MEASURED",
+        "samples": 305,
+        "center_mean": [
+          0.6839222527862936,
+          0.7291697037603199
+        ],
+        "center_median": [
+          0.683969231364699,
+          0.7291391411662774
+        ],
+        "center_p05": [
+          0.6827821830334062,
+          0.7284850384725643
+        ],
+        "center_p95": [
+          0.6850728965546098,
+          0.7299232618711234
+        ],
+        "center_std": [
+          0.0007917107689674589,
+          0.00045822531741290145
+        ],
+        "max_radius": 0.006388854423754654
+      }
+    },
+    {
+      "slot_id": "R2C5",
+      "center_normalized": [
+        0.8524217446337672,
+        0.7236362259054654
+      ],
+      "status": "PROPOSED_FROM_MEASURED_REAL_LIVE",
+      "measurement": {
+        "status": "MEASURED",
+        "samples": 305,
+        "center_mean": [
+          0.8523939955717879,
+          0.7236406016580291
+        ],
+        "center_median": [
+          0.8524217446337672,
+          0.7236362259054654
+        ],
+        "center_p05": [
+          0.8508933425595019,
+          0.7229855067324413
+        ],
+        "center_p95": [
+          0.8536798223140379,
+          0.7244480206251824
+        ],
+        "center_std": [
+          0.0009280637762683171,
+          0.00045195979897738673
+        ],
+        "max_radius": 0.0060563990435456745
+      }
+    }
+  ],
+  "parent_pocket_association": {
+    "policy": "FULL_POCKET_BBOX_IN_EXACTLY_ONE_PARENT",
+    "parent_track_required": true,
+    "ownership_status_required": "ASSIGNED",
+    "status": "REUSED_EXISTING_CODE"
+  },
+  "decision_policy": {
+    "min_consistent_frames": 3,
+    "min_detection_confidence": 0.96,
+    "slot_match_tolerance_normalized": 0.015
+  },
+  "class_mapping": {
+    "blister_full": "EVIDENCE_ONLY",
+    "blister_partial": "BROKEN",
+    "pocket_empty": "MISSING",
+    "pocket_ok": "OK",
+    "pocket_wrong": "WRONG_MODEL"
+  },
+  "occlusion_policy": {
+    "missing_detection_is_defect": false,
+    "incomplete_slot_visibility": "REJECT_FRAME_UNKNOWN",
+    "explicit_pocket_empty_required_for_missing": true,
+    "status": "PROPOSED"
+  },
+  "conflict_policy": {
+    "multiple_stable_defect_types": "UNKNOWN",
+    "ambiguous_parent_or_pocket": "REJECT_FRAME_UNKNOWN",
+    "duplicate_slot": "REJECT_FRAME_UNKNOWN",
+    "status": "PROPOSED"
+  },
+  "review_status": {
+    "product_identity": "OPERATOR_APPROVAL_REQUIRED",
+    "expected_pocket_count": "PROPOSED_FROM_MEASURED",
+    "pocket_slots": "PROPOSED_FROM_MEASURED",
+    "confidence_threshold": "PROPOSED_NOT_DEFECT_VALIDATED",
+    "temporal_confirmation": "PROPOSED_NOT_DEFECT_VALIDATED",
+    "occlusion_conflict": "OPERATOR_APPROVAL_REQUIRED",
+    "production_release": "BLOCKED"
+  },
+  "source_evidence": {
+    "source": "REAL_LIVE",
+    "vision_session_id": "c23fe8a6-aca1-4d3a-b983-fa6dd0fd12b5",
+    "tracking_generation": "633eed84-ee00-478a-8685-2dfcdba79900",
+    "object_uid": "2885404e-5836-5543-a0a5-6941908293f3",
+    "frames_path": "D:\\Blister_AI_System\\.runtime\\phase09b_live_observations\\run-20261029T055358685286Z\\vision\\run-20261029T055403741626Z\\frames.jsonl",
+    "frames_sha256": "7b4b824b5cc0dc18ae40be95b39dbe1cc7df423faf6e5449b3193231ee5ca058",
+    "observations": 305,
+    "pocket_count_distribution": {
+      "10": 305
+    },
+    "usable_layout_frames": 305,
+    "row_shape_distribution": {
+      "(5, 5)": 305
+    },
+    "parent_confidence": {
+      "min": 0.9649184346199036,
+      "max": 0.9685247540473938
+    },
+    "pocket_confidence": {
+      "min": 0.9645299911499023,
+      "max": 0.9750877618789673
+    },
+    "measured_min_confidence": 0.9645299911499023,
+    "measured_max_slot_radius": 0.007292192010648656,
+    "preview_source": "D:\\Blister_AI_System\\.runtime\\phase09b_live_observations\\run-20261029T055358685286Z\\preview_last_historical.png",
+    "preview_source_sha256": "e03de459b8aafd3c902f1005d2924a0ef50c561b0129228c7efad5d80d4eeb16",
+    "generated_at_utc": "2026-10-29T11:07:31.999568+00:00",
+    "ground_truth": "NOT_AVAILABLE"
+  },
+  "proposal_basis": {
+    "expected_count": "MODE_OF_PER_OBSERVATION_ASSIGNED_POCKET_COUNT",
+    "slot_centers": "MEDIAN_NORMALIZED_POCKET_CENTERS_ACROSS_USABLE_REAL_LIVE_FRAMES",
+    "confidence_threshold": "FLOOR_MEASURED_MIN_TO_0.01_DIAGNOSTIC_ONLY",
+    "slot_tolerance": "2X_MAX_MEASURED_SLOT_RADIUS_ROUNDED_UP_DIAGNOSTIC_ONLY",
+    "temporal_frames": "THREE_FRAMES_PROPOSED_NOT_VALIDATED_ON_REAL_DEFECTS"
+  }
+}

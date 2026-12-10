@@ -1,0 +1,13 @@
+{
+  "schema_version": "detection-roi/v1",
+  "revision": "proposal-20261021-01",
+  "parent_revision": null,
+  "setup_id": "P1-A-20261016-132546",
+  "image_size_px": [1280, 960],
+  "bounds_xyxy_px": [95, 110, 1210, 958],
+  "policy": "CENTER_INCLUSIVE",
+  "source": "USER_APPROXIMATE_SCREENSHOT_COORDINATES",
+  "approval_status": "PROPOSED",
+  "reference_image": null,
+  "note": "Screenshot not supplied locally; original-pixel overlay requires operator review. Does not alter calibration or PICK ROI."
+}

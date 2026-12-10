@@ -1,0 +1,9 @@
+# C1 preparation only. Starting this service opens a public Quick Tunnel (C2).
+services:
+  cloudflared:
+    image: cloudflare/cloudflared:latest
+    container_name: blister-cloudflared
+    entrypoint: ["cloudflared"]
+    command: ["tunnel", "--no-autoupdate", "--url", "http://host.docker.internal:8000"]
+    # A restart can change the public URL and require a backend origin update.
+    restart: "no"
